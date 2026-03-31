@@ -1,0 +1,8 @@
+ollama
+faster-whisper
+pyautogui
+mss
+chromadb
+Pillow
+pynput
+pydantic
